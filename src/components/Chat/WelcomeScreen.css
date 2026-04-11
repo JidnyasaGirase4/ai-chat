@@ -3,13 +3,17 @@
   align-items: center;
   justify-content: center;
   flex: 1;
-  padding: var(--space-8);
+  padding: var(--space-6) var(--space-4);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .welcome__content {
   text-align: center;
-  max-width: 640px;
+  max-width: 600px;
   width: 100%;
+  margin: auto;
+  padding-top: var(--space-4);
 }
 
 .welcome__icon {
@@ -21,8 +25,15 @@
   border-radius: var(--radius-2xl);
   background: var(--color-accent-gradient);
   color: white;
-  margin-bottom: var(--space-6);
+  margin-bottom: var(--space-5);
   animation: scaleIn 0.4s ease;
+  overflow: visible;
+}
+
+.welcome__icon svg {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
 }
 
 .welcome__title {
@@ -43,7 +54,7 @@
 .welcome__subtitle {
   font-size: var(--font-size-md);
   color: var(--color-text-secondary);
-  margin-bottom: var(--space-10);
+  margin-bottom: var(--space-8);
   line-height: var(--line-height-relaxed);
 }
 
@@ -51,13 +62,14 @@
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: var(--space-3);
+  margin-bottom: var(--space-4);
 }
 
 .welcome__prompt-card {
   display: flex;
   align-items: flex-start;
   gap: var(--space-3);
-  padding: var(--space-4);
+  padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-xl);
   border: 1px solid var(--color-border);
   background: var(--color-bg-secondary);
@@ -79,12 +91,22 @@
   justify-content: center;
   flex-shrink: 0;
   margin-top: 2px;
+  color: var(--color-accent);
+  width: 24px;
+  height: 24px;
+}
+
+.welcome__prompt-icon svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
 }
 
 .welcome__prompt-text {
   display: flex;
   flex-direction: column;
   gap: 4px;
+  min-width: 0;
 }
 
 .welcome__prompt-title {
@@ -97,29 +119,205 @@
   font-size: var(--font-size-xs);
   color: var(--color-text-tertiary);
   line-height: var(--line-height-normal);
+  word-break: break-word;
 }
 
-/* Mobile */
+/* =============================================
+   Tablets & Large phones (481px - 768px)
+   iPad Mini, tablets, large phones landscape
+   ============================================= */
 @media (max-width: 768px) {
   .welcome {
-    padding: var(--space-6) var(--space-4);
+    padding: var(--space-5) var(--space-4);
+    align-items: flex-start;
+  }
+
+  .welcome__content {
+    padding-top: var(--space-3);
+    max-width: 520px;
+  }
+
+  .welcome__icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: var(--space-4);
+  }
+
+  .welcome__icon svg {
+    width: 30px;
+    height: 30px;
   }
 
   .welcome__title {
     font-size: var(--font-size-2xl);
+    margin-bottom: var(--space-2);
+  }
+
+  .welcome__subtitle {
+    margin-bottom: var(--space-6);
+  }
+
+  .welcome__prompts {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-3);
+  }
+
+  .welcome__prompt-card {
+    padding: var(--space-3);
+  }
+}
+
+/* =============================================
+   Medium phones (391px - 480px)
+   iPhone 12/13/14/15, Pixel 5/6/7, Galaxy S21+
+   ============================================= */
+@media (max-width: 480px) {
+  .welcome {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .welcome__content {
+    padding-top: var(--space-2);
+  }
+
+  .welcome__icon {
+    width: 52px;
+    height: 52px;
+    margin-bottom: var(--space-3);
+    border-radius: var(--radius-xl);
+  }
+
+  .welcome__icon svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .welcome__title {
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--space-2);
+  }
+
+  .welcome__subtitle {
+    font-size: var(--font-size-sm);
+    margin-bottom: var(--space-4);
+  }
+
+  .welcome__prompts {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-2);
+  }
+
+  .welcome__prompt-card {
+    padding: var(--space-2) var(--space-3);
+    gap: var(--space-2);
+    border-radius: var(--radius-lg);
+  }
+
+  .welcome__prompt-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .welcome__prompt-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .welcome__prompt-title {
+    font-size: var(--font-size-xs);
+  }
+
+  .welcome__prompt-desc {
+    font-size: 0.6875rem;
+    line-height: 1.4;
+  }
+}
+
+/* =============================================
+   Small phones (361px - 390px)
+   iPhone SE 2nd/3rd, iPhone 13 mini, Galaxy A series
+   ============================================= */
+@media (max-width: 390px) {
+  .welcome {
+    padding: var(--space-3) var(--space-2);
+  }
+
+  .welcome__icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .welcome__icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .welcome__title {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--space-1);
+  }
+
+  .welcome__subtitle {
+    font-size: var(--font-size-xs);
+    margin-bottom: var(--space-3);
   }
 
   .welcome__prompts {
     grid-template-columns: 1fr;
+    gap: var(--space-2);
+  }
+
+  .welcome__prompt-card {
+    padding: var(--space-2);
+  }
+}
+
+/* =============================================
+   Tiny phones (≤360px)
+   iPhone SE 1st gen (320px), Galaxy S small,
+   older/budget Android phones
+   ============================================= */
+@media (max-width: 360px) {
+  .welcome {
+    padding: var(--space-2);
+  }
+
+  .welcome__content {
+    padding-top: var(--space-1);
   }
 
   .welcome__icon {
-    width: 56px;
-    height: 56px;
+    width: 44px;
+    height: 44px;
+    margin-bottom: var(--space-2);
+    border-radius: var(--radius-lg);
   }
 
   .welcome__icon svg {
-    width: 28px;
-    height: 28px;
+    width: 22px;
+    height: 22px;
+  }
+
+  .welcome__title {
+    font-size: 1.125rem;
+  }
+
+  .welcome__subtitle {
+    font-size: 0.75rem;
+    margin-bottom: var(--space-2);
+  }
+
+  .welcome__prompt-card {
+    padding: var(--space-2);
+    gap: var(--space-1);
+  }
+
+  .welcome__prompt-title {
+    font-size: 0.6875rem;
+  }
+
+  .welcome__prompt-desc {
+    font-size: 0.625rem;
+    line-height: 1.35;
   }
 }
