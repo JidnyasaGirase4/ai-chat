@@ -1,8 +1,17 @@
 # ThinkWave - AI Chat Assistant
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Project-0A66C2?style=for-the-badge&logo=netlify&logoColor=white)](http://frolicking-macaron-b10d42.netlify.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Project-0A66C2?style=for-the-badge&logo=netlify&logoColor=white)](https://thinkwave-ai-chat.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jidnyasa-girase-b54693170/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JidnyasaGirase4)
 
-🔗 **Live Demo:** [http://frolicking-macaron-b10d42.netlify.app](http://frolicking-macaron-b10d42.netlify.app)
+🔗 **Live Demo:** [https://thinkwave-ai-chat.netlify.app/](https://thinkwave-ai-chat.netlify.app/)
+
+## 👤 Author
+
+**Jidnyasa Girase** — Frontend Developer
+- 💼 LinkedIn: [linkedin.com/in/jidnyasa-girase](https://www.linkedin.com/in/jidnyasa-girase-b54693170/)
+- 💻 GitHub: [github.com/JidnyasaGirase4](https://github.com/JidnyasaGirase4)
+- 📧 Email: jidnyasagirase12@gmail.com
 
 ---
 
