@@ -1,4 +1,10 @@
-# Getting Started with Create React App
+# ThinkWave - AI Chat Assistant
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Project-0A66C2?style=for-the-badge&logo=netlify&logoColor=white)](http://frolicking-macaron-b10d42.netlify.app)
+
+🔗 **Live Demo:** [http://frolicking-macaron-b10d42.netlify.app](http://frolicking-macaron-b10d42.netlify.app)
+
+---
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
